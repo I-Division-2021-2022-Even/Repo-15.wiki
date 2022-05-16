@@ -1,6 +1,39 @@
 # Pertinent Information
-## Team 15 - Puzzle Box
-### Member-4
+# Team 15 - Puzzle Box
+## Member-2 Pradhan
+
+### TITLE:  APPRENTICE MAZE PUZZLE BOX
+
+
+Source - https://www.diyncrafty.com/diy-puzzle-box-plans
+
+
+
+
+
+![3007130a-5b45-4a97-8d75-86e029604c5c](https://user-images.githubusercontent.com/105099669/168522148-b5c6ab42-2a62-4bfe-9589-106719d304af.jpg)
+
+
+
+
+
+Working Mechanism - 
+The nail puzzle box is a traditional wooden puzzle with an oriental style, which can be labeled as ancient Chinese. This box consists of 8 parts and all the parts are nailed together. The rule is to place three nails in non-countersunk holes of one block. Traditionally, this type of box is called "the treasure chest of the Lingnan family." It demonstrates not only fine craftsmanship but also intelligence and wisdom. There are no screws, glue, or tape.
+The rule is to place three nails in non-countersunk holes of a block. This nail puzzle box is made from Carbon plywood and contains a sliding nail mechanism.
+
+
+
+![d27f3861-fe9a-4f1d-85eb-8336ee81d4a9](https://user-images.githubusercontent.com/105099669/168522227-9f6ad3a1-070a-462e-bad5-b16f70bd3e0e.jpg)
+
+
+.
+
+.
+
+.
+
+
+## Member-4 Puneet
 
 
 ### Steam Turbine Puzzle Box
@@ -12,7 +45,6 @@ Source link - https://www.etsy.com/in-en/listing/1171300207/the-steam-turbine-pu
 
 
 
-![Puzzle Box](https://www.etsy.com/in-en/listing/1171300207/the-steam-turbine-puzzle-box-stl-files?ref=share_v4_lx)
 ![07334fcf-dce3-4890-8bd4-ab6735a57d0a](https://user-images.githubusercontent.com/105099669/168503900-ac9047b0-2d41-4de1-b054-086cabcec05b.jpg)
 
 
