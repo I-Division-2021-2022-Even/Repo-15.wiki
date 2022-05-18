@@ -10,4 +10,4 @@ Once all five LED’s are lit up, a relay is triggered which then activates a so
 
 Link: https://hackaday.com/2014/05/14/electronic-puzzle-box-uses-only-discrete-components/
 ![dicehack](https://user-images.githubusercontent.com/105469175/169096160-328428a7-a6f3-472d-a97a-da2ae66f79be.png)
-![dicehack](https://user-images.githubusercontent.com/105469175/169096366-c412b641-7dfa-4b25-afae-b421ae136538.png)
+
